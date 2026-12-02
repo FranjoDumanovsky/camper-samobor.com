@@ -108,6 +108,5 @@ Manager too.
 - No favicon, canonical, Open Graph or `hreflang` tags.
 - No 404 page.
 - Old `wp-content/uploads/...` image URLs 404 after step 7.
-- Content quirks copied as-is from the live site: price dates say 2022, English
-  detail pages end with a Croatian "Napomena" note, the footer is English on
+- Content quirk copied as-is from the live site: the footer is English on
   Croatian pages.
