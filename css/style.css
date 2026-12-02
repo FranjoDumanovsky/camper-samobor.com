@@ -523,7 +523,7 @@ h5, .service-title { font-weight: 600; font-size: 20px; line-height: 1.5; color:
   margin: 14px 0 37px;
   padding: 20px 0 13px;
 }
-.cards { margin-bottom: 32px; align-items: flex-start; }
+.cards { margin-bottom: 32px; align-items: flex-start; justify-content: center; }
 .cards .col-33 { transition: background .3s; border-radius: 11px; }
 
 .card {

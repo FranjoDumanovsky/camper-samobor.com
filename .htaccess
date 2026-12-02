@@ -37,10 +37,13 @@ DirectoryIndex index.html
   RewriteRule ^ahor-en/?$ /en/ahorn.html [R=301,L]
   RewriteRule ^ahorn-as-en/?$ /en/ahorn-as.html [R=301,L]
   RewriteRule ^ahorn-ad-en/?$ /en/ahorn-ad.html [R=301,L]
-  RewriteRule ^benimar-tessoro-en/?$ /en/benimar-tessoro.html [R=301,L]
 
   # Croatian motorhomes
-  RewriteRule ^(pilote|rimor|ahorn|ahorn-as|ahorn-ad|benimar-tessoro)/?$ /$1.html [R=301,L]
+  RewriteRule ^(pilote|rimor|ahorn|ahorn-as|ahorn-ad)/?$ /$1.html [R=301,L]
+
+  # Benimar Tessoro is no longer offered: old and new URLs go to the homepage
+  RewriteRule ^(en/benimar-tessoro\.html|benimar-tessoro-en/?)$ /en/ [R=301,L]
+  RewriteRule ^benimar-tessoro(\.html|/)?$ / [R=301,L]
 
   # WordPress pages and demo posts that have no static equivalent
   RewriteRule ^(bavaria-en|hymer-carado-en)/?$ /en/ [R=301,L]

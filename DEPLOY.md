@@ -16,7 +16,7 @@ currently holds the WordPress site. Going live replaces WordPress.
 | URL | File |
 |-----|------|
 | `/` (Croatian home) | `index.html` |
-| `/pilote.html` … (Croatian motorhomes) | `pilote.html`, `rimor.html`, `ahorn.html`, `ahorn-as.html`, `ahorn-ad.html`, `benimar-tessoro.html` |
+| `/pilote.html` … (Croatian motorhomes) | `pilote.html`, `rimor.html`, `ahorn.html`, `ahorn-as.html`, `ahorn-ad.html` |
 | `/en/` (English home) | `en/index.html` |
 | `/en/pilote.html` … | `en/*.html` |
 
@@ -108,6 +108,6 @@ Manager too.
 - No favicon, canonical, Open Graph or `hreflang` tags.
 - No 404 page.
 - Old `wp-content/uploads/...` image URLs 404 after step 7.
-- Content quirks copied as-is from the live site: price dates say 2022, the
-  English Benimar page has a Croatian heading, English detail pages end with a
-  Croatian "Napomena" note, the footer is English on Croatian pages.
+- Content quirks copied as-is from the live site: price dates say 2022, English
+  detail pages end with a Croatian "Napomena" note, the footer is English on
+  Croatian pages.
